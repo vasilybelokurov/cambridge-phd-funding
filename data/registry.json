@@ -27869,34 +27869,6 @@
   {
    "date": "2026-10-25",
    "summary": "Funding-related text changed",
-   "title": "Jesus College — Postgraduate scholarships and bursaries: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries"
-  },
-  {
-   "date": "2026-10-25",
-   "summary": "Funding-related text changed",
-   "title": "Jesus College — Postgraduate finance, funding, costs: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges"
-  },
-  {
-   "date": "2026-10-25",
-   "summary": "Funding-related text changed",
-   "title": "Selwyn College — Graduate funding: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.sel.cam.ac.uk/joining-selwyn/graduates/funding"
-  },
-  {
-   "date": "2026-10-25",
-   "summary": "Funding-related text changed",
-   "title": "St Catharine's College — Postgraduate prospectus (bursaries and scholarships section): funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.caths.cam.ac.uk/study-us/postgraduate-study/prospectus"
-  },
-  {
-   "date": "2026-10-25",
-   "summary": "Funding-related text changed",
    "title": "St Catharine's College — Tunku scholarships: funding page changed",
    "type": "PAGE_CHANGED",
    "url": "https://www.caths.cam.ac.uk/tunku-scholarships"
@@ -31365,12 +31337,40 @@
    "title": "St Catharine's College — Harding Distinguished Postgraduate Scholars: funding page changed",
    "type": "PAGE_CHANGED",
    "url": "https://www.caths.cam.ac.uk/harding"
+  },
+  {
+   "date": "2026-12-13",
+   "summary": "Funding-related text changed",
+   "title": "Jesus College — Postgraduate scholarships and bursaries: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries"
+  },
+  {
+   "date": "2026-12-13",
+   "summary": "Funding-related text changed",
+   "title": "Jesus College — Postgraduate finance, funding, costs: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges"
+  },
+  {
+   "date": "2026-12-13",
+   "summary": "SSLError: HTTPSConnectionPool(host='www.damtp.cam.ac.uk', port=443): Max retries exceeded with url: /jobs/studentships (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+   "title": "DAMTP — Currently available studentships: page unavailable",
+   "type": "SOURCE_ERROR",
+   "url": "https://www.damtp.cam.ac.uk/jobs/studentships"
+  },
+  {
+   "date": "2026-12-13",
+   "summary": "SSLError: HTTPSConnectionPool(host='www.damtp.cam.ac.uk', port=443): Max retries exceeded with url: /externally-funded-opportunities (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+   "title": "DAMTP — Externally funded opportunities: page unavailable",
+   "type": "SOURCE_ERROR",
+   "url": "https://www.damtp.cam.ac.uk/externally-funded-opportunities"
   }
  ],
  "meta": {
   "award_year": "2027/28",
-  "last_run": "2026-12-13T00:07:30+00:00",
-  "runs": 53
+  "last_run": "2026-12-13T23:50:06+00:00",
+  "runs": 54
  },
  "outbox": [],
  "pages": {
@@ -32198,7 +32198,7 @@
    }
   },
   "https://www.damtp.cam.ac.uk/externally-funded-opportunities": {
-   "fail_runs": 1,
+   "fail_runs": 2,
    "last_changed": "2026-12-07",
    "last_error": "SSLError: HTTPSConnectionPool(host='www.damtp.cam.ac.uk', port=443): Max retries exceeded with url: /externally-funded-opportunities (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
    "name": "DAMTP — Externally funded opportunities",
@@ -32249,7 +32249,7 @@
    }
   },
   "https://www.damtp.cam.ac.uk/jobs/studentships": {
-   "fail_runs": 1,
+   "fail_runs": 2,
    "last_changed": "2026-10-20",
    "last_error": "SSLError: HTTPSConnectionPool(host='www.damtp.cam.ac.uk', port=443): Max retries exceeded with url: /jobs/studentships (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
    "name": "DAMTP — Currently available studentships",
@@ -32943,11 +32943,11 @@
   },
   "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges": {
    "fail_runs": 0,
-   "last_changed": "2026-12-12",
+   "last_changed": "2026-12-13",
    "name": "Jesus College — Postgraduate finance, funding, costs",
    "snapshot": {
     "deadlines": [],
-    "digest": "9ba374004209f867a0929dc3afeee8c621fe24a85c2da1feaf02a8b058c2b1ca",
+    "digest": "c2548161b0b66c7730a6b9dbc766afea184832f4e44880d1199dc5bbc10b3e3e",
     "error": null,
     "final_url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges",
     "lines": [
@@ -32966,7 +32966,6 @@
      "A donation of £18 (2026) per annum to the Southern Africa Fund for Education is made as a contribution to charities working to support development initiatives in all sub-Sahara Africa. The charities that benefit are decided by a committee of Jesus College students.",
      "This is a one-off charge of £15 , which secures life-time membership of the JCCS (Jesus College Cambridge Society). The Society’s aim is to keep members in touch with one another and with the College, and it organises several events for ‘Old Members’ each year. Virtually all Jesuans are members of JCCS, but membership is not compulsory.",
      "Postgraduate",
-     "When applying to Cambridge colleges it can feel a bit overwhelming as there are so many to choose from. I applied to Jesus College because it has a large MCR which was important for me because I wanted to feel part of a community. Now that I’m doing my PhD here, I’m very glad I did choose a college with a large postgraduate community. Throughout the year there are lots of postgraduate events, including formal dinners, special formals at Christmas and Easter, bops in the bar and film nights in...",
      "It is a well-accepted opinion in Cambridge that Jesus College is the best college and no other college even comes a distant second. Its sports grounds are enormous, its buildings are mesmerising, its libraries are rich, its chapel is the oldest, its accommodation is the best value for money, its international community is diverse, its religious circles are the most welcoming, and its members are the smartest, kindest and the friendliest. It is one of the central colleges that aims to offer three years accommodation to postgraduates, and has comparatively...",
      "Jesus College has been a great home for me during my PhD. I chose Jesus College for a number of reasons – first, the location. We are central enough to be within easy walking distance of most things, but far enough away to avoid the hustle and bustle (and tourists in summer!). The College also has extensive grounds, with amenities like the hockey pitch, football pitch and tennis courts all on site. Secondly, the accommodation is some of the best I’ve seen in Cambridge. My house was newly renovated when..."
     ],
@@ -32977,11 +32976,11 @@
   },
   "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries": {
    "fail_runs": 0,
-   "last_changed": "2026-12-12",
+   "last_changed": "2026-12-13",
    "name": "Jesus College — Postgraduate scholarships and bursaries",
    "snapshot": {
     "deadlines": [],
-    "digest": "97ac3f5a991a530f7b7b68c0c663db2a28b06016f3e5a20756370583dcb13455",
+    "digest": "aa8dcb21532d802a5f12bf76b79a19b5792b2c7ffb3404b8edf8ec7393aab102",
     "error": null,
     "final_url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries",
     "lines": [
@@ -33016,9 +33015,9 @@
      "In July and August each year we invite applications for paid research fellowships, two in an arts subject and one in a science subject. Fellowships normally last three years, and are open to those who have completed, or are close to completing, their doctoral research. More information is available during July and August on our vacancies page .",
      "If you have any questions about postgraduate scholarships at Jesus College please email us at pgscholarships@jesus.cam.ac.uk .",
      "Postgraduate",
-     "It is a well-accepted opinion in Cambridge that Jesus College is the best college and no other college even comes a distant second. Its sports grounds are enormous, its buildings are mesmerising, its libraries are rich, its chapel is the oldest, its accommodation is the best value for money, its international community is diverse, its religious circles are the most welcoming, and its members are the smartest, kindest and the friendliest. It is one of the central colleges that aims to offer three years accommodation to postgraduates, and has comparatively...",
+     "Jesus College has been a great home for me during my PhD. I chose Jesus College for a number of reasons – first, the location. We are central enough to be within easy walking distance of most things, but far enough away to avoid the hustle and bustle (and tourists in summer!). The College also has extensive grounds, with amenities like the hockey pitch, football pitch and tennis courts all on site. Secondly, the accommodation is some of the best I’ve seen in Cambridge. My house was newly renovated when...",
      "When applying to Cambridge colleges it can feel a bit overwhelming as there are so many to choose from. I applied to Jesus College because it has a large MCR which was important for me because I wanted to feel part of a community. Now that I’m doing my PhD here, I’m very glad I did choose a college with a large postgraduate community. Throughout the year there are lots of postgraduate events, including formal dinners, special formals at Christmas and Easter, bops in the bar and film nights in...",
-     "I chose Jesus College because of the great mixture of undergraduates and postgraduates, and when I first visited I thought it was the most beautiful place I had ever seen! The sense of community in Jesus has had an enormous impact on my experience here. Whether you need help, advice, cheering up or even just a chat there is always someone there to put a smile on your face. From the MCR committee to the Porters, the canteen staff to the gardeners, everyone is so friendly and welcoming. Jesus also..."
+     "It is a well-accepted opinion in Cambridge that Jesus College is the best college and no other college even comes a distant second. Its sports grounds are enormous, its buildings are mesmerising, its libraries are rich, its chapel is the oldest, its accommodation is the best value for money, its international community is diverse, its religious circles are the most welcoming, and its members are the smartest, kindest and the friendliest. It is one of the central colleges that aims to offer three years accommodation to postgraduates, and has comparatively..."
     ],
     "status": 200,
     "title": "Scholarships and Bursaries | Jesus College in the University of Cambridge",
@@ -33339,7 +33338,7 @@
    }
   },
   "https://www.murrayedwards.cam.ac.uk/study-us/postgraduates/postgraduate-funding": {
-   "fail_runs": 53,
+   "fail_runs": 54,
    "last_changed": null,
    "last_error": "HTTP 403",
    "name": "Murray Edwards College — Postgraduate funding",
@@ -33966,7 +33965,7 @@
    }
   },
   "https://www.robinson.cam.ac.uk/prospective-students/postgraduate/sykes-studentship": {
-   "fail_runs": 16,
+   "fail_runs": 17,
    "last_changed": "2026-10-20",
    "last_error": "HTTP 403",
    "name": "Robinson College — Sykes Studentship",
