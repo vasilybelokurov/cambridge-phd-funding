@@ -220,7 +220,7 @@
     "about": "At King's, we are fortunate to have some additional funds available, to partially or fully support a small number of applicants, based on a variety of eligibility criteria. Studentships are available for both PhD and Masters students. Most studentships are for full-time students, although part-time students can be considered in exceptional cases. The exact amounts of any studentships can vary, and we encourage applications from anyone who wishes to apply. It is possible that King's College will partner with other funders for some of these studentships.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "King's College",
@@ -236,8 +236,8 @@
     "funder": "King's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "10 (approximately)",
     "nationality": null,
@@ -375,7 +375,7 @@
     "about": "The Aker Scholarship at University of Cambridge is available to Masters and PhD applicants from Norway or with a strong link to Norway. The scholarship is tenable at any College of the University of Cambridge and in any subject excluding premium rate courses. This fund is offered in partnership with Anne Grete Eidsvig and Kjell Inge Røkkes Charitable Foundation for Education, Norway. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -689,8 +689,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:40:32",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "10 (approximately)",
     "nationality": null,
@@ -751,7 +751,7 @@
     "about": "A donation from the Alborada Trust will provide at least one scholarship to support students pursuing research in Veterinary Sciences or Medicine at Wolfson College. Awards vary in size, with most in the range between £3,000 and £10,000, with a possibility of renewal, subject to satisfactory academic progress. ﻿Preference is given to applicants in Veterinary Sciences. The College will also seek co-funding from other University partners to increase the amount of the award to cover a student's full costs, but this cannot be guaranteed.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Wolfson College",
@@ -825,8 +825,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": null,
@@ -912,8 +912,8 @@
     "funder": "Lucy Cavendish College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "USA",
@@ -986,8 +986,8 @@
     "funder": "Faculty of Asian and Middle Eastern Studies",
     "last_updated": "22 Sep 2026 14:36:50",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "3 (approximately)",
     "nationality": null,
@@ -1084,8 +1084,8 @@
     "funder": "Student Funding Team",
     "last_updated": "19 Nov 2026 09:44:43",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -1247,8 +1247,8 @@
     "funder": "Emmanuel College",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": "Commonwealth countries",
@@ -1392,7 +1392,7 @@
     "about": "This scholarship is only tenable at Pembroke College, and is offered every three years to a PhD applicant in Philosophy. This scholarship is offered in partnership with The Boustany Foundation and Pembroke College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": "Pembroke College",
@@ -1496,8 +1496,8 @@
     "funder": "Selwyn College",
     "last_updated": "25 Nov 2026 16:47:41",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -1783,7 +1783,7 @@
     "about": "The Cambridge Australia Scholarships are available to Masters and PhD applicants from Australia in all subjects excluding premium rate courses. They are tenable at any College of the University of Cambridge. This fund is offered in partnership with Cambridge Australia Scholarships.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -2098,8 +2098,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:41:07",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "12 (approximately)",
     "nationality": "Australia",
@@ -2319,7 +2319,7 @@
     "about": "This scholarship is available to international MRes+PhD candidates under the department of Oncology. It is tenable at any College. This studentship is offered in partnership with The Cancer Research UK Cambridge Centre. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": "Cambridge Centre Home Page | CRUK CC",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -2413,7 +2413,7 @@
     "about": "The Cambridge Caribbean Scholarship is available to Masters and PhD applicants from the Caribbean. The Scholarship is tenable at any College of the University of Cambridge and in any subject, excluding premium rate courses. The Programme supports students of outstanding academic ability and it is hoped that alumni will form a cohort of talented people who contribute to the future development of the Caribbean region. Offered in partnership with the University of Cambridge and Trinity College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -2726,8 +2726,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:41:44",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "4 (approximately)",
     "nationality": "32 nationalities",
@@ -2794,7 +2794,7 @@
     "about": "The Cambridge Trust International Scholarships are offered to applicants who are from countries other than the United Kingdom or Ireland who are highly ranked by their prospective Departments within the University. The scholarships are awarded on the basis of academic ability and research potential, examination results, and references. The financial situation of applicants does not affect selection. The scholarships are tenable at any College of the University of Cambridge and in any subject, excluding premium rate courses.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -3081,7 +3081,7 @@
     "about": "The Cambridge Marshall PhD Scholarship is available to PhD applicants from the USA who are recipients of a two-year Marshall Scholarship. The scholarship funds the third year of a three-year PhD course in any subject excluding premium rate courses and is tenable at any College of the University of Cambridge. Offered in partnership with Marshall Scholarships. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -3281,7 +3281,7 @@
     "about": "The Cambridge Thai Foundation Scholarship is available to applicants from Thailand at Masters and PhD level. It is tenable at any College of the University of Cambridge and in any subject excluding premium rate courses. Offered in partnership with the Cambridge Thai Foundation.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -3595,8 +3595,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:43:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "4 (approximately)",
     "nationality": null,
@@ -3666,7 +3666,7 @@
     "about": "The Cambridge Trust and Mastercard Foundation Trailblazer scholarship is an exciting new award for doctoral applicants from the African continent. The award is intended to support African applicants whose research could contribute to the theme of “climate resilience and sustainability” with particular areas of focus being: Securing a just transition for all Securing the World’s Food Future Energy, Materials and Circular Economy Nature for People and Planet Earth Systems for a Safer Future Planetary Health Please see the eligibility criteria for further information. The award is tenable at any college. Offered in partnership with Mastercard Foundation.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -3872,7 +3872,7 @@
     "about": "The Cambridge Trust Global South Trailblazer Scholarship is an exciting new award for doctoral applicants from the Global South. The award is intended to attract applicants whose research could contribute to the sustainable development of the Global South with reference to one of the following five themes: Energy and infrastructure Global health solutions AI, data and digital innovation Governance, policy and systems Human identity and culture Please see the eligibility criteria for further information. The award is tenable at any college.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -4068,7 +4068,7 @@
     "about": "The Cambridge Trust MB/PhD Scholarship is offered to applicants with Overseas fee status who are applying for the School of Clinical Medicine's MB/PhD Programme. It is tenable at any college. This scholarship is offered in partnership with the School of Clinical Medicine.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -4415,7 +4415,7 @@
     "about": "The Charlie Perkins Cambridge Scholarship is available to Masters or PhD applicants from Australia who are of Aboriginal or Torres Strait Islander descent. The scholarship is tenable at any College of the University of Cambridge and in any subject excluding premium rate courses. This fund is offered in partnership with the Charlie Perkins Scholarship Trust and Cambridge Australia Scholarships. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -4727,8 +4727,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:45:41",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": "Australia",
@@ -4799,7 +4799,7 @@
     "about": "Applicants to Clare Hall are eligible for this bursary which offer support towards fees and maintenance costs. This Bursary was established by Professor Eric Carlson, Former Chair of the History Department at Gustavus Adolphus College in Minnesota in memory of Professor Marjorie Chibnall, a distinguished medieval historian and Fellow of Clare Hall, to be given to an outstanding student with financial needs. While all students are eligible, preference will be given to students of medieval history or any period of British history. The bursary is awarded annually, to a value of £1000.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Clare Hall",
@@ -4816,8 +4816,8 @@
     "funder": "Clare Hall",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -4901,8 +4901,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -4985,8 +4985,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -5074,8 +5074,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -5239,8 +5239,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -5318,8 +5318,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "20 (approximately)",
     "nationality": null,
@@ -5402,8 +5402,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -5544,8 +5544,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "Hong Kong",
@@ -5659,8 +5659,8 @@
     "funder": "Christ's College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -6058,7 +6058,7 @@
     "about": "Applicants to Clare Hall in all subjects are eligible for this bursary which offers support towards fees and maintenance costs. Awards of up to £500 for maintenance support, based on academic merit and financial need.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Clare Hall",
@@ -6074,8 +6074,8 @@
     "funder": "Clare Hall",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -6229,7 +6229,7 @@
     "about": "This award is for students studying a PhD in an exact science. The award is expected to be match funded. You will need to be willing to transfer to Corpus Christi to take up this award. Preference will be given to applicants who list Corpus Christi as their first College choice. This scholarship is provided through the generous support of the Worshipful Company of Girdlers .",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Corpus Christi College",
@@ -6399,7 +6399,7 @@
     "about": "This scholarship is available to PhD candidates from Hong Kong, in the fields of Natural Sciences, Technology and Medicine, excluding premium rate courses. It is tenable at any College. This scholarship is offered in partnership with The Croucher Foundation. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -6656,8 +6656,8 @@
     "funder": "Darwin College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "Venezuela,; Venezuela, Bolivarian Rep of",
@@ -7053,7 +7053,7 @@
     "about": "The Dominey Scholarship supports a postgraduate student studying at Lucy Cavendish College for up to three years of full-time study at £9,000 per annum. Preference will be given to a Lucy Cavendish student continuing from MPhil to PhD.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Lucy Cavendish College",
@@ -7150,8 +7150,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": null,
@@ -7453,8 +7453,8 @@
     "funder": "Magdalene College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -7799,8 +7799,8 @@
     "funder": "EPSRC (Engineering and Physical Sciences Research Council)",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "10 (approximately)",
     "nationality": null,
@@ -7935,8 +7935,8 @@
     "funder": "EPSRC (Engineering and Physical Sciences Research Council)",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "10 (approximately)",
     "nationality": null,
@@ -8415,8 +8415,8 @@
     "funder": "Lucy Cavendish College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "UK Only,; United Kingdom",
@@ -8640,7 +8640,7 @@
     "about": "The Hirst Player Scholarship is funded from income from the Fund established in memory of Eric Noel Player and Wilfrid Bertram Hirst (both Fitzwilliam Hall 1911-14) to provide bursaries and studentships for Postgraduate students, preferably ordinands, reading for a Degree or a Diploma in Theology.",
     "additional_form": "Online Application form on the College website: https://www.fitz.cam.ac.uk/pg-funding; Applications for Shipley, Hirst Player and Gibson Scholarships are all considered together. Only one application is necessary.",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "30 Sep 2027",
     "college": "Fitzwilliam College",
@@ -8916,8 +8916,8 @@
     "funder": "Clare Hall",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -9003,8 +9003,8 @@
      "Other e.g. research area"
     ],
     "fee_status": [
-     "Overseas",
-     "Home"
+     "Home",
+     "Overseas"
     ],
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:18",
@@ -9378,8 +9378,8 @@
     "funder": "Gates Cambridge",
     "last_updated": "28 Sep 2026 16:24:47",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "55 (approximately)",
     "nationality": "255 nationalities",
@@ -9744,8 +9744,8 @@
     "funder": "Gates Cambridge",
     "last_updated": "15 Oct 2026 08:41:54",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "20 (approximately)",
     "nationality": "United States",
@@ -9916,8 +9916,8 @@
     "funder": "Student Funding Team",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "4",
     "nationality": null,
@@ -10082,7 +10082,7 @@
     "about": "The Dinah James Scholarship is open to a postgraduate wishing to undertake study in an aspect of Tropical Medicine or related Global Health fields. The College will also seek co-funding from other University funding bodies to increase the amount of the award, but this cannot be guaranteed. We welcome applications from anyone with the above eligibility criteria, with the understanding that successful candidates of this award become members of Girton College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Girton College",
@@ -10121,8 +10121,8 @@
     "funder": "Girton College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": null,
@@ -10192,7 +10192,7 @@
     "about": "The Girton Hong Kong Founder's Scholarship is available to students who are permanent residents of Hong Kong. There is no restriction with regard to subject area. The College will also seek co-funding from other University funding bodies to increase the amount of the award, but this cannot be guaranteed. We welcome applications from anyone with the above eligibility criteria, with the understanding that successful candidates of this award become members of Girton College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Girton College",
@@ -10210,8 +10210,8 @@
     "funder": "Girton College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "Hong Kong",
@@ -10272,7 +10272,7 @@
     "about": "The Irene Hallinan Scholarship is open to postgraduate applicants wishing to undertake study in the area of Arts & Humanities and Social Sciences. The College will also seek co-funding from other University funding bodies to increase the amount of the award, but this cannot be guaranteed. We welcome applications from anyone with the above eligibility criteria, with the understanding that successful candidates of this award become members of Girton College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Girton College",
@@ -10332,8 +10332,8 @@
     "funder": "Girton College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -10403,7 +10403,7 @@
     "about": "The Maria Luisa de Sanchez Scholarship is available to students of Venezuelan nationality. The College will also seek co-funding from other University funding bodies to increase the amount of the award, but this cannot be guaranteed. We welcome applications from anyone with the above eligibility criteria, with the understanding that successful candidates of this award become members of Girton College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Girton College",
@@ -10421,8 +10421,8 @@
     "funder": "Girton College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "Venezuela, Bolivarian Rep of",
@@ -10488,7 +10488,7 @@
     "about": "This Girton College Scholarship is open to postgraduate applicants wishing to undertake study in the area of Physical Sciences, Mathematics, Computing and Engineering. The College will also seek co-funding from other University funding bodies to increase the amount of the award, but this cannot be guaranteed. We welcome applications from anyone with the above eligibility criteria, with the understanding that successful candidates of this award become members of Girton College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Girton College",
@@ -10524,8 +10524,8 @@
     "funder": "Girton College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -10785,8 +10785,8 @@
     "funder": "Faculty of Asian and Middle Eastern Studies",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": null,
@@ -10845,7 +10845,7 @@
     "about": "This scholarship is available to applicants set at the Home fee rate who wish to take a PhD in the University's Department of Applied Mathematics & Theoretical Physics. It is tenable at any College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -11103,7 +11103,7 @@
     "about": "The Hill Foundation Scholarship is available to applicants who are nationals of and ordinarily resident in the Russian Federation and who are applying to any full-time Master's or PhD courses at the University of Cambridge. It is tenable at any College of the University of Cambridge and in any subject excluding premium rate courses. Offered in partnership with The Hill Foundation.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -11416,8 +11416,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:46:17",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "15 (approximately)",
     "nationality": "Russian Federation",
@@ -11659,8 +11659,8 @@
     "funder": "Homerton College",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "6",
     "nationality": null,
@@ -11724,7 +11724,7 @@
     "about": "The Hong Kong Jockey Club Scholarships are funded by The Hong Kong Jockey Club Charities Trust. Since 1998, the Trust has been awarding annual scholarships at Hong Kong’s tertiary institutions to students who combine outstanding academic performance with a strong commitment to serving the community. The Hong Kong Jockey Club Graduate Scholarship at the University of Cambridge is open to applicants who are enrolling in a full-time PhD or Masters degree programmes, and are permanently resident in Hong Kong.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -12039,8 +12039,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 15:09:29",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "3 (approximately)",
     "nationality": null,
@@ -12281,7 +12281,7 @@
     "about": "This award is available to Masters and PhD applicants from India. It is tenable at any College. It is not available for premium rate courses. This scholarship is offered in partnership with the Inlaks Shivdasani Foundation. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -12570,8 +12570,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:46:53",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "5 (approximately)",
     "nationality": "India",
@@ -12813,8 +12813,8 @@
     "funder": "St Catharine’s College",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": null,
@@ -12881,7 +12881,7 @@
     "about": "The Jameel Education Foundation Cambridge Scholarship is available to PhD applicants from Afghanistan, Algeria, Azerbaijan, Bangladesh, Bosnia and Herzegovina, Chad, Comoros, Djibouti, Egypt, Eritrea, Gambia, Indonesia, Iran, Iraq, Jordan, Malaysia, Maldives, Mali, Mauritania, Niger, Nigeria, Oman, Pakistan, Palestine, Saudi Arabia, Senegal, Somalia, Sudan, Syria, Tajikistan, Tunisia, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan and Yemen. The scholarship is tenable at any College of the University of Cambridge and in the following subjects (excluding premium rate courses): Biological Sciences, Engineering, Medicine, Physical Sciences and Technology. Priority will be given to applicants whose research is considered likely to contribute to the future development of their home country or region. Offered in partnership with the Jameel Education Foundation UK.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -13132,8 +13132,8 @@
     "funder": "Faculty of Asian and Middle Eastern Studies",
     "last_updated": "29 Sep 2026 15:28:22",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "3 (approximately)",
     "nationality": null,
@@ -13195,7 +13195,7 @@
     "about": "The Jardine Cambridge Graduate Scholarship is available to Masters and PhD applicants from Cambodia, China, Hong Kong, Indonesia, Malaysia, Myanmar, Philippines, Singapore, Taiwan, Thailand or Vietnam who demonstrate leadership traits and a commitment to serving the community. The scholarship is awarded in any academic subject excluding premium rate courses and is tenable at 4 Cambridge Colleges: Downing; Magdalene; Peterhouse or Trinity. Offered in partnership with the Jardine Foundation.",
     "additional_form": "Selected candidates will be sent a separate Jardine Scholarship application form and will be required to complete and return it to the Jardine Foundation for review.",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -13509,8 +13509,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:47:36",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "5 (approximately)",
     "nationality": null,
@@ -14325,7 +14325,7 @@
     "about": "The Khazanah Cambridge Scholarship is available to applicants from Malaysia for undergraduate or postgraduate study, in any subject excluding Medicine and premium rate courses. The scholarship is tenable at any College of the University of Cambridge. This fund is offered in partnership with Yayasan Khazanah. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -14592,8 +14592,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:48:02",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "5 (approximately)",
     "nationality": "Malaysia",
@@ -14662,7 +14662,7 @@
     "about": "These scholarships are for PhD students who are citizens of, or ordinarily resident in, Small Island Developing States of the Commonwealth pursuing courses in any subject with a focus on strengthening capacity in key themes within those States. Please look at the eligibility section for a list of eligible countries. The scholarships are fully-funded and tenable at any College, and in any subject excluding premium rate courses.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -15269,7 +15269,7 @@
     "about": "This scholarship is available to international PhD candidates in the field of Biological Science (MRC Laboratory of Molecular Biology). It is tenable at any College. This scholarship is offered in partnership with the MRC Laboratory for Molecular Biology as part of UKRI. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -15375,8 +15375,8 @@
     "funder": "St John's College",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -15669,7 +15669,7 @@
     "about": "The Manuel López-Rey Studentship in Criminology is awarded from the Manuel López-Rey Fund, given to the University by Mrs Grace López-Rey in memory of her husband, Professor Manuel López-Rey, a former Visiting Fellow of the Institute. Studentships are normally awarded for one year only. The Manuel Lopez-Rey Studentship will go towards one year of University Composition Fees up to a maximum award of £30,000. If your University Composition Fees are less than £30,000, the value of your award will match the cost of your fees. If your University Composition Fees are being fully paid by an external body, you are not eligible to apply for this award. The Studentship may not be available in every academic year.",
     "additional_form": "Application forms can be found here:; Manuel López-Rey Studentship Application Form 2026-27 – Fill in form; Referee forms can be found here:; https://www.crim.cam.ac.uk/Courses/funding; Two academic references need to be submitted by the referees by the application deadline. Professional references are acceptable if you are unable to nominate two academic referees.",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "10 Jan 2027",
     "college": null,
@@ -15693,8 +15693,8 @@
     "funder": "Institute of Criminology",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -15885,8 +15885,8 @@
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -15945,7 +15945,7 @@
     "about": "The University of Cambridge is partnering with Martingale Foundation to offer fully-funded postgraduate scholarships. Martingale’s mission is to enable and nurture talented individuals from low-socioeconomic backgrounds to access and thrive within world-leading postgraduate research. The partnership will provide fully-funded PhD scholarships for maths, AI and computer science related courses starting in October 2027. The scholarships will be available for students from low-socioeconomic backgrounds, who want to pursue: Mathematics: PhD in Applied Mathematics and Theoretical Physics PhD in Pure Mathematics and Mathematical Statistics Artificial Intelligence: PhD in Computer Science PhD in Human-Inspired Artificial Intelligence Applicants should apply directly to Martingale Foundation. More information on how to apply and more details on the eligibility criteria can be found here. Funding application deadline: Applicants must apply to Martingale by 18 October 2026, and to the University by your course funding deadline (either December or January), you can find this on the right hand side of your course page under funding deadlines. These awards may be co-funded with University funds or fully funded by Martingale. Applicants must have been selected by Martingale as a qualified candidate to be eligible to be selected for this funding. Martingale has a partnership with St John's College and Applicants are encouraged to attend this college to promote cohort building.",
     "additional_form": "Applicants should apply directly to Martingale Foundation by the 18th October 2026",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "St John's College",
@@ -16179,8 +16179,8 @@
     "funder": "Magdalene College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "28 nationalities",
@@ -16315,7 +16315,7 @@
     "about": "Two entrance bursaries of £1,000 each awarded to new postgraduate students in the area of media and visual studies. The candidates for the bursary are likely to be PhD or MPhil students in the subjects of Film and Screen Studies, Sociology (The Sociology of Media and Culture), or students within languages, archaeology, gender studies, anthropology, history of art or digital humanities who are conducting research within the field of media and visual studies. The bursaries are open to Clare Hall students of both Home and Overseas fee status, and will be awarded on the basis of merit, and need.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Clare Hall",
@@ -16358,8 +16358,8 @@
     "funder": "Clare Hall",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2",
     "nationality": null,
@@ -17128,8 +17128,8 @@
     "funder": "Faculty of Asian and Middle Eastern Studies",
     "last_updated": "21 Sep 2026 15:44:07",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -17187,7 +17187,7 @@
     "about": "This scholarship is available to PhD candidates from the USA for the NIH MD/PhD programme. It is tenable at any College. This scholarship is offered in partnership with the NIH Ox/Cam Programme, School of Clinical Medicine, University of Cambridge. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -17380,7 +17380,7 @@
     "about": "This scholarship is kindly provided by an alumnus of the college. There is one award of £2,500, offered in preference to a fully or partially self-funded student. This is open to all applicants for LLM or for PhD in the Faculty of Law (or another department if topic is sufficiently law-related), with preference for those who specify Hughes Hall as their first choice college.",
     "additional_form": "See application form; Scholarships and bursaries - Hughes Hall (cam.ac.uk); .",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "31 May 2027",
     "college": "Hughes Hall",
@@ -17401,8 +17401,8 @@
     "funder": "Hughes Hall",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -18159,8 +18159,8 @@
     "funder": "St Catharine’s College",
     "last_updated": "09 Sep 2026 11:35:17",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": null,
@@ -18369,8 +18369,8 @@
      "Other e.g. research area"
     ],
     "fee_status": [
-     "Overseas",
-     "Home"
+     "Home",
+     "Overseas"
     ],
     "funder": "Student Funding Team",
     "last_updated": "09 Sep 2026 11:35:19",
@@ -18514,7 +18514,7 @@
     "about": "Funded by a generous donation to Wolfson College by Professor Anthony Swain, this scholarship will support a postgraduate Home UK student researching infrastructure technology.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Wolfson College",
@@ -18557,8 +18557,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -18618,7 +18618,7 @@
     "about": "Applicants to Clare Hall in Computer Science or Mathematics are eligible for this bursary. An award of up to £1000 is made to an outstanding student for support towards fees and maintenance costs.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Clare Hall",
@@ -18641,8 +18641,8 @@
     "funder": "Clare Hall",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -18722,8 +18722,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:15",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -18808,8 +18808,8 @@
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": "India",
@@ -18879,7 +18879,7 @@
     "about": "The Reuben Cambridge Postgraduate Scholarship is available to postgraduate applicants, in any subject (excluding premium rate courses), who are ordinarily resident in Israel. Up to 3 scholarships (2 x Masters and 1 x PhD) may be offered each academic year. This fund is offered in partnership with the Reuben Foundation.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -19194,8 +19194,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:49:04",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "3",
     "nationality": null,
@@ -19278,8 +19278,8 @@
     "funder": "Student Funding Team",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "4 (approximately)",
     "nationality": null,
@@ -19338,7 +19338,7 @@
     "about": "The Roberta Sykes Cambridge Scholarship is available to Masters or PhD applicants from Australia who are of Aboriginal or Torres Strait Islander descent. It is tenable at any College of the University of Cambridge and in any subject excluding premium rate courses. This fund is offered in partnership with The Aurora Education Foundation and Cambridge Australia Scholarships. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -19650,8 +19650,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:49:33",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": "Australia",
@@ -19722,7 +19722,7 @@
     "about": "In collaboration with the Cambridge Trust 'Rowan Williams Cambridge Studentship' programme, Girton College is pleased to offer two co-funded PhD and Masters studentships. The Rowan Williams Cambridge Studentship supports students who face severe barriers in coming to study in Cambridge. Applicants should be from an area of instability or zone of conflict and, or have been, at risk of discrimination, persecution, suffering, violence or other abuse of their human rights. Detailed information about this studentship can be found at: https://www.cambridgetrust.org/scholarship/rowan-williams-cambridge-studentship/ The successful candidate of this co-funded Studentship will become a member of Girton College. To be considered for this award, Applicants must apply to the Cambridge Trust Rowan Williams fund in their application to the University to be considered eligible for this fund and answer all associated questions for the fund. More information can be found here: Rowan Williams Cambridge Studentship - Postgraduate Funding Search",
     "additional_form": "The Rowan Williams Studentship requires applicants to apply to the Cambridge Trust Rowan Williams Studentship via the application portal. More information can be found here:; Rowan Williams Cambridge Studentship - Postgraduate Funding Search",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Girton College",
@@ -19739,8 +19739,8 @@
     "funder": "Girton College",
     "last_updated": "23 Sep 2026 15:18:12",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2",
     "nationality": null,
@@ -19807,7 +19807,7 @@
     "about": "The Rowan Williams Cambridge Studentship is a programme established by the Cambridge Trust to support students who face severe barriers in coming to study in Cambridge. It is available to applicants at all levels, in any subject excluding premium courses, and is tenable at any College. Applicants should be from an area of instability or zone of conflict and/or have been at risk of discrimination, persecution, suffering, violence or other abuse of their human rights. The studentship is available to overseas applicants and those already in the UK, including those who are seeking asylum or who have Refugee status",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -20118,8 +20118,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:50:13",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "10 (approximately)",
     "nationality": null,
@@ -20255,7 +20255,7 @@
     "about": "This scholarship is offered to applicants who are taking a PhD in the field of Medicine (excluding premium rate courses). It is tenable at any College. Offered in partnership with the School of Clinical Medicine.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -20483,8 +20483,8 @@
     "funder": "Murray Edwards College",
     "last_updated": "27 Oct 2026 16:44:58",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -20799,7 +20799,7 @@
     "about": "This scholarship is available to international PhD candidates whose research relates to a Commonwealth country or countries (excluding the UK), in the fields of Arts and Humanities or Humanities and Social Sciences, excluding premium rate courses. It is tenable at any College of the University of Cambridge. This fund is offered in partnership with the Smuts Memorial Fund, University of Cambridge.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -20983,8 +20983,8 @@
     "funder": "St John's College",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "9 (approximately)",
     "nationality": null,
@@ -21366,7 +21366,7 @@
     "about": "This scholarship is available to PhD applicants from Taiwan in any subject excluding courses subject to clinical fees and any premium rate courses. It is tenable at any College. This scholarship is offered in partnership with the Ministry of Education, Republic of China (Taiwan). Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -21575,8 +21575,8 @@
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -21640,7 +21640,7 @@
     "about": "This studentship is linked to the Whittle Lab in Engineering and follows in the footsteps of the innovator Bob Feilden to advance the propulsion and power sectors towards Net Zero. It is open to any area of research within The Whittle Laboratory. The two main areas are aerospace propulsion and land-based power generation, where researchers are striving to help industrial partners to achieve net zero by 2050. They also lead the way in developing new computational and experimental methods which provide the tools needed to tackle some of engineering’s biggest challenges. See https://whittle.eng.cam.ac.uk/research/ for a list of current research topics.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "King's College",
@@ -21904,8 +21904,8 @@
     "funder": "Lucy Cavendish College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -21984,8 +21984,8 @@
     "funder": "Homerton College",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2",
     "nationality": null,
@@ -22134,7 +22134,7 @@
     "about": "The Lisa Hall Scholarship recognises the service and the commitment of Professor Hall, who retired from Queens’ College at the end of 2021/’22, after nearly 34 years as a Fellow, Undergraduate tutor, Graduate tutor, and first female Vice-President. The award will cover fees and subsistence for UK-domiciled or overseas students at up to the home student rate from access and under-represented backgrounds (including women in STEM) with no (or little) award from elsewhere. One Ph.D. Scholarship will normally be offered at a time, the award is tenable for 3 years with the possibility to be extended to the 4 th year. The award holder must become a member of Queens’ College, Cambridge. For further details, please contact graduate.office@queens.cam.ac.uk . The award of a Scholarship is conditional upon being accepted by the relevant University Department (via PAO). You are required to fill out an additional application form to apply for this scholarship. Use the checklist below to ensure you have all the right supporting documents before applying. Cambridge University application form Curriculum Vitae Copy of your postgraduate research proposal, for applicants to research-based courses A statement of eligibility and the reasons why you should be considered for this award (no more than one side of A4) Transcript Please note you do not need to have been accepted by Queens’ College to apply for this scholarship, however, the Lisa Hall Scholarship is only tenable at Queens’ College, therefore, in order, to take up this award you must matriculate at Queens’ College.",
     "additional_form": "Please apply; via our online application form; by 30 April 2027 at 3 pm.",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "30 Apr 2027",
     "college": "Queens' College",
@@ -22839,7 +22839,7 @@
     "about": "This studentship is available to Masters and PhD applicants who are citizens of Japan wishing to study Computer Science or subjects with a strong computer science component. It is tenable at any College. This studentship is offered in partnership with The Tazaki Foundation, Downing College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -23144,8 +23144,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 11:29:32",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "5 (approximately)",
     "nationality": "Japan",
@@ -23464,8 +23464,8 @@
     "funder": "Department of Archaeology",
     "last_updated": "09 Sep 2026 11:35:19",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": null,
@@ -23710,8 +23710,8 @@
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "6 (approximately)",
     "nationality": null,
@@ -23806,8 +23806,8 @@
     "funder": "Trinity Hall",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": null,
@@ -23892,8 +23892,8 @@
     "funder": "Trinity Hall",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": null,
@@ -23975,8 +23975,8 @@
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "20 (approximately)",
     "nationality": null,
@@ -24061,8 +24061,8 @@
     "funder": "Trinity College",
     "last_updated": "09 Sep 2026 11:35:18",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "10 (approximately)",
     "nationality": null,
@@ -24410,8 +24410,8 @@
     "funder": "St Catharine’s College",
     "last_updated": "09 Sep 2026 11:35:17",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": "Malaysia",
@@ -24554,7 +24554,7 @@
     "about": "The University of Central Asia Cambridge Scholarship is available for Masters and PhD applicants from Afghanistan, Kazakhstan, Kyrgyzstan, Pakistan, Tajikistan, Turkmenistan or Uzbekistan. Priority will be given to applicants from the University of Central Asia's Founding States: the Kyrgyz Republic, the Republic of Tajikistan and the Republic of Kazajhstan. The scholarship is tenable at any College of the University of Cambridge and in the following fields: Computer Science; Media & Communications; Earth and Environmental Sciences, Development Economics; Engineering, Cultural Heritage and Society and Public Policy. This award does not include premium rate courses. Offered in partnership with the University of Central Asia. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -24869,8 +24869,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:52:36",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "3 (approximately)",
     "nationality": "7 nationalities",
@@ -25193,7 +25193,7 @@
     "about": "These prestigious awards are available to PhD applicants from the UK and Ireland, with home fee status, in any subject excluding premium rate courses, and are awarded on the basis of academic ability and research potential, examination results, and references. The financial situation of candidates does not affect selection. They are tenable at any College.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -25571,7 +25571,7 @@
     "about": "The Vicky Noon Cambridge Scholarship is available to Masters applicants from Pakistan. The scholarship is tenable at any College of the University of Cambridge in the fields of Natural Sciences, Applied Sciences or Humanities and Social Sciences. Premium rate courses are excluded. PhD applicants are also considered on occasion. Offered in partnership with the Noon Educational Foundation.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -25855,8 +25855,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:53:40",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": "Pakistan",
@@ -25918,7 +25918,7 @@
     "about": "Wakefield Scholarships are for persons intending to pursue a course of advanced study or research at the Institute of Criminology. Scholarships are awarded from the benefaction of Mrs Priscilla Mitchell (née Wakefield) in memory of her brother, Captain Edward Roger Wakefield, and also in recognition of the historic work of her forebears, Edward Gibbon Wakefield, Daniel Bell Wakefield, William Hayward Wakefield, and Arthur Wakefield in the development of New Zealand, South Australia, and Canada in the nineteenth century. Wakefield Scholarships are open to any person who was born or educated in Australia, Canada, or New Zealand. If two or more candidates born or educated in Australia are equally well qualified, preference is given to a candidate who was born or educated in South Australia. Scholarships are awarded annually, but Wakefield Scholars are eligible for re-election, provided that the tenure of a Scholarship does not normally exceed three years in all. The value of the Wakefield Scholarship is determined by the course of study: PhD: One award of £20,000 towards University Composition Fees and/or maintenance. MPhil: One award of £20,000 towards University Composition Fees and/or maintenance.",
     "additional_form": "Application forms can be found here:; Wakefield Scholarship Application Form 2026-27 – Fill in form; Referee forms can be found here:; https://www.crim.cam.ac.uk/Courses/funding; Two academic references need to be submitted by the referees by the application deadline. Professional references are acceptable if you are unable to nominate two academic referees.",
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit; Other (see below)",
+    "basis": "Academic merit; Financial need (including Hardship); Other (see below)",
     "closed": false,
     "closes_text": "10 Jan 2027",
     "college": null,
@@ -25942,8 +25942,8 @@
     "funder": "Institute of Criminology",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2",
     "nationality": "Wakefield Scholarships are open to any person who was born or educated in Australia, Canada, or New Zealand.",
@@ -26098,8 +26098,8 @@
     "funder": "Faculty of Music",
     "last_updated": "09 Sep 2026 11:35:20",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "2 (approximately)",
     "nationality": null,
@@ -26164,7 +26164,7 @@
     "about": "This scholarship is available for PhD applicants from Canada in any subject in the field of Engineering, Natural Sciences and Physical Sciences (excluding premium rate courses). It is tenable at any college. This scholarship is offered in partnership with the William & Margaret Brown Fund.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -26426,7 +26426,7 @@
     "about": "The Williams Papworth Studentship provides full or partial support for students from the Tibetan Plateau or surrounding countries or regions. Preference may be given to applicants who are ethnically or culturally connected with the Himalayan region. The studentship is normally available for one-year postgraduate courses. Consideration will be given only in exceptional circumstances to those seeking support for PhDs or who have spent extended periods of time studying in universities in Western Europe, USA, Canada or Australia. The Studentship seeks to support students committed to the practical application of knowledge and/or the development of ideas. The potential of the applicant to make a significant, positive and forward-looking contribution to his/her own community and the wider world is overall more important than the subject of study, ethnicity or religious affiliation. Past students have studied Criminology, Veterinary Science, Conservation Leadership, Linguistics and Education. Applications from those wishing to study other academic disciples are also welcome although preference will not normally be given to those wishing to study Social Anthropology. Premium rate courses are not included. The Studentship is tenable at any College. This scholarship is offered in partnership with Bill and Hilary Papworth.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": null,
@@ -26737,8 +26737,8 @@
     "funder": "Cambridge Trust",
     "last_updated": "28 Sep 2026 16:54:21",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1 (approximately)",
     "nationality": null,
@@ -26935,8 +26935,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -27046,8 +27046,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -27115,7 +27115,7 @@
     "about": "£3,500 per year is available to support a student who requires financial assistance to pursue their studies. Awards are based on academic merit. No separate application is required, but only students who list Wolfson as their first choice are guaranteed full consideration for this scholarship.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "Same as funding deadline for the course",
     "college": "Wolfson College",
@@ -27131,8 +27131,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -27215,8 +27215,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:16",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "1",
     "nationality": null,
@@ -27362,8 +27362,8 @@
     "funder": "Wolfson College",
     "last_updated": "09 Sep 2026 11:35:14",
     "level": [
-     "PhD",
-     "Masters"
+     "Masters",
+     "PhD"
     ],
     "n_awards": "4 (approximately)",
     "nationality": null,
@@ -27508,7 +27508,7 @@
     "about": "The Woolf Fisher Scholarship at Cambridge is available to PhD applicants from New Zealand in any subject excluding premium rate courses. It is tenable at any College within the University of Cambridge. This fund is offered in partnership with the Woolf Fisher Trust. Please note, you must apply via an external application to the funding partner as well as opting into this fund in the funding section of the Cambridge admissions application in order to be considered.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -27707,7 +27707,7 @@
     "about": "The Woolf Institute Cambridge Scholarship is available to PhD applicants in subjects relevant to the work of the Institute (excluding premium rate courses). These subjects will be within the fields of Arts, Humanities, and Social Sciences. The scholarship is tenable at any College of the University of Cambridge. Interested applicants should familiarise themselves with the work of the Woolf Institute to ensure their research is relevant, and look at current Scholars and Alumni to see the range of research projects and disciplines supported by the Institute.",
     "additional_form": null,
     "award_year": "2027/28",
-    "basis": "Financial need (including Hardship); Academic merit",
+    "basis": "Academic merit; Financial need (including Hardship)",
     "closed": false,
     "closes_text": "View fund for details",
     "college": null,
@@ -27866,48 +27866,6 @@
  },
  "discovered": {},
  "history": [
-  {
-   "date": "2026-10-28",
-   "summary": "Funding-related text changed",
-   "title": "Magdalene College — Postgraduate scholarships and bursaries: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.magd.cam.ac.uk/study-magdalene/postgraduate-study/postgraduate-scholarships-and-bursaries"
-  },
-  {
-   "date": "2026-10-29",
-   "summary": "Trinity College · Home: possible, Overseas: possible",
-   "title": "G-Research Trinity PhD Studentship",
-   "type": "CHANGED",
-   "url": "https://www.student-funding.cam.ac.uk/fund/g-research-trinity-phd-studentships-2026"
-  },
-  {
-   "date": "2026-10-29",
-   "summary": "Funding-related text changed",
-   "title": "Darwin College — Awards and scholarships: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.darwin.cam.ac.uk/study/awards/"
-  },
-  {
-   "date": "2026-10-29",
-   "summary": "Funding-related text changed",
-   "title": "Gonville and Caius College — Postgraduate studentships: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.cai.cam.ac.uk/apply-caius/postgraduates/postgraduate-studentships"
-  },
-  {
-   "date": "2026-10-29",
-   "summary": "Funding-related text changed",
-   "title": "Gonville and Caius College — Postgraduate costs and funding: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.cai.cam.ac.uk/apply-caius/postgraduates/postgraduate-costs-and-funding"
-  },
-  {
-   "date": "2026-10-29",
-   "summary": "Funding-related text changed",
-   "title": "Jesus College — Postgraduate scholarships and bursaries: funding page changed",
-   "type": "PAGE_CHANGED",
-   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries"
-  },
   {
    "date": "2026-10-29",
    "summary": "Funding-related text changed",
@@ -31365,12 +31323,54 @@
    "title": "St Catharine's College — Harding Distinguished Postgraduate Scholars: funding page changed",
    "type": "PAGE_CHANGED",
    "url": "https://www.caths.cam.ac.uk/harding"
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Trinity College · Home: possible, Overseas: possible",
+   "title": "G-Research Trinity PhD Studentship",
+   "type": "CHANGED",
+   "url": "https://www.student-funding.cam.ac.uk/fund/g-research-trinity-phd-studentships-2026"
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Funding-related text changed",
+   "title": "Gonville and Caius College — Postgraduate studentships: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.cai.cam.ac.uk/apply-caius/postgraduates/postgraduate-studentships"
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Funding-related text changed",
+   "title": "Gonville and Caius College — Postgraduate costs and funding: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.cai.cam.ac.uk/apply-caius/postgraduates/postgraduate-costs-and-funding"
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Funding-related text changed",
+   "title": "Homerton College — Postgraduate fees and funding: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.homerton.cam.ac.uk/study-here/postgraduate-study/fees-funding"
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Funding-related text changed",
+   "title": "Jesus College — Postgraduate scholarships and bursaries: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries"
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Funding-related text changed",
+   "title": "Jesus College — Postgraduate finance, funding, costs: funding page changed",
+   "type": "PAGE_CHANGED",
+   "url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges"
   }
  ],
  "meta": {
   "award_year": "2027/28",
-  "last_run": "2026-12-16T03:48:59+00:00",
-  "runs": 56
+  "last_run": "2026-12-16T19:01:22+00:00",
+  "runs": 57
  },
  "outbox": [],
  "pages": {
@@ -31564,7 +31564,7 @@
       "date": "2024-12-03"
      }
     ],
-    "digest": "bf6d63f76cf9cded59c80349893bda001f79f59fb3e37ede7d6ad537437a4181",
+    "digest": "ec661aafc6c711ffdc83a5434c1df2f7bd83741bb9a06caa75fbec0764719032",
     "error": null,
     "final_url": "https://www.cai.cam.ac.uk/apply-caius/postgraduates/postgraduate-costs-and-funding",
     "lines": [
@@ -31603,9 +31603,7 @@
      "Postgraduate Accommodation",
      "Find out more Postgraduate Accommodation",
      "Postgraduate studentships",
-     "Find out more Postgraduate studentships",
-     "International recognition for Caius alumnus",
-     "Find out more International recognition for Caius alumnus"
+     "Find out more Postgraduate studentships"
     ],
     "status": 200,
     "title": "Postgraduate costs and funding | Gonville & Caius",
@@ -31618,7 +31616,7 @@
    "name": "Gonville and Caius College — Postgraduate studentships",
    "snapshot": {
     "deadlines": [],
-    "digest": "fea68ef7156a7725ac8883805cfd2f2558adff2f44e7d8c196d7ae64e6af95fa",
+    "digest": "6b0c3a1904ed89660722cf239fc9ae27d0c11c5e3c33b78bb64a3b9810a25017",
     "error": null,
     "final_url": "https://www.cai.cam.ac.uk/apply-caius/postgraduates/postgraduate-studentships",
     "lines": [
@@ -31676,9 +31674,7 @@
      "There are also external funding opportunities for postgraduate study. Some useful resources include:",
      "British Council – Study UK – provides useful information on country specific funding and funding opportunities for international students.",
      "UK Government Postgraduate Masters & Doctoral Loans - The UK Government provides Postgraduate Loans for Masters & PhD students through a scheme administered by Student Finance England. These typically do not cover the cost of full fees and maintenance but are a contribution to your costs.",
-     "For further information about external funding, scholarships and loans, please see the University website .",
-     "International recognition for Caius alumnus",
-     "Find out more International recognition for Caius alumnus"
+     "For further information about external funding, scholarships and loans, please see the University website ."
     ],
     "status": 200,
     "title": "Postgraduate studentships | Gonville & Caius",
@@ -32199,7 +32195,7 @@
    }
   },
   "https://www.damtp.cam.ac.uk/externally-funded-opportunities": {
-   "fail_runs": 4,
+   "fail_runs": 5,
    "last_changed": "2026-12-07",
    "last_error": "SSLError: HTTPSConnectionPool(host='www.damtp.cam.ac.uk', port=443): Max retries exceeded with url: /externally-funded-opportunities (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
    "name": "DAMTP — Externally funded opportunities",
@@ -32250,7 +32246,7 @@
    }
   },
   "https://www.damtp.cam.ac.uk/jobs/studentships": {
-   "fail_runs": 4,
+   "fail_runs": 5,
    "last_changed": "2026-10-20",
    "last_error": "SSLError: HTTPSConnectionPool(host='www.damtp.cam.ac.uk', port=443): Max retries exceeded with url: /jobs/studentships (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
    "name": "DAMTP — Currently available studentships",
@@ -32812,7 +32808,7 @@
   },
   "https://www.homerton.cam.ac.uk/study-here/postgraduate-study/fees-funding": {
    "fail_runs": 0,
-   "last_changed": "2026-12-04",
+   "last_changed": "2026-12-16",
    "name": "Homerton College — Postgraduate fees and funding",
    "snapshot": {
     "deadlines": [
@@ -32821,7 +32817,7 @@
       "date": "2027-02-15"
      }
     ],
-    "digest": "5e01f585443108125159c15e5e79a65f020681eea6d47698cfd2bbc1ce6bd498",
+    "digest": "cc5b1da20470b804b8c986dbfac9544184d89e8a54121af4792b4ad824611c25",
     "error": null,
     "final_url": "https://www.homerton.cam.ac.uk/study-here/postgraduate-study/fees-funding",
     "lines": [
@@ -32867,6 +32863,7 @@
      "Postgraduate FAQs and Glossary",
      "Meet Our Funded Postgraduates",
      "Postgraduate Student Stories",
+     "Homerton graduates star in new musical in London",
      "Homerton and the Aziz Foundation launch postgraduate scholarships for British Muslims"
     ],
     "status": 200,
@@ -32944,11 +32941,11 @@
   },
   "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges": {
    "fail_runs": 0,
-   "last_changed": "2026-12-15",
+   "last_changed": "2026-12-16",
    "name": "Jesus College — Postgraduate finance, funding, costs",
    "snapshot": {
     "deadlines": [],
-    "digest": "665f18306b4b6a55ed43895dac1944817624b3d0cd15ab108c2c9467c868dab8",
+    "digest": "78f8147c35a4d7cb72a298d5aaca7aca1a42343e0188d2a43d0f74b9c15fda9d",
     "error": null,
     "final_url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges",
     "lines": [
@@ -32967,8 +32964,7 @@
      "A donation of £18 (2026) per annum to the Southern Africa Fund for Education is made as a contribution to charities working to support development initiatives in all sub-Sahara Africa. The charities that benefit are decided by a committee of Jesus College students.",
      "This is a one-off charge of £15 , which secures life-time membership of the JCCS (Jesus College Cambridge Society). The Society’s aim is to keep members in touch with one another and with the College, and it organises several events for ‘Old Members’ each year. Virtually all Jesuans are members of JCCS, but membership is not compulsory.",
      "Postgraduate",
-     "Jesus College, my home. I am truly grateful to be able to call Jesus College my second home. It was my preferred option when I first applied for my MPhil and I could not be happier to still be here during my PhD! There are many reasons why Jesus stands out from the other colleges: from its fantastic facilities to its glorious formal dinners and to its wonderful café and brewery room. The Quincentenary Library is a lovely place to study. It has many spaces to choose from and everything...",
-     "Jesus College has been a great home for me during my PhD. I chose Jesus College for a number of reasons – first, the location. We are central enough to be within easy walking distance of most things, but far enough away to avoid the hustle and bustle (and tourists in summer!). The College also has extensive grounds, with amenities like the hockey pitch, football pitch and tennis courts all on site. Secondly, the accommodation is some of the best I’ve seen in Cambridge. My house was newly renovated when...",
+     "I chose Jesus College because of the great mixture of undergraduates and postgraduates, and when I first visited I thought it was the most beautiful place I had ever seen! The sense of community in Jesus has had an enormous impact on my experience here. Whether you need help, advice, cheering up or even just a chat there is always someone there to put a smile on your face. From the MCR committee to the Porters, the canteen staff to the gardeners, everyone is so friendly and welcoming. Jesus also...",
      "When applying to Cambridge colleges it can feel a bit overwhelming as there are so many to choose from. I applied to Jesus College because it has a large MCR which was important for me because I wanted to feel part of a community. Now that I’m doing my PhD here, I’m very glad I did choose a college with a large postgraduate community. Throughout the year there are lots of postgraduate events, including formal dinners, special formals at Christmas and Easter, bops in the bar and film nights in..."
     ],
     "status": 200,
@@ -32982,7 +32978,7 @@
    "name": "Jesus College — Postgraduate scholarships and bursaries",
    "snapshot": {
     "deadlines": [],
-    "digest": "3ae642511b6714db14babc032f8b349fa367a1dc3fa7a248d2ffe200085a34db",
+    "digest": "2cd7f79f25648e538e4328d49af442b2c4e35e5a836c5b1a643b8de447e6feea",
     "error": null,
     "final_url": "https://www.jesus.cam.ac.uk/college/postgraduate/finance-funding-costs-and-charges/scholarships-and-bursaries",
     "lines": [
@@ -33017,10 +33013,7 @@
      "In July and August each year we invite applications for paid research fellowships, two in an arts subject and one in a science subject. Fellowships normally last three years, and are open to those who have completed, or are close to completing, their doctoral research. More information is available during July and August on our vacancies page .",
      "If you have any questions about postgraduate scholarships at Jesus College please email us at pgscholarships@jesus.cam.ac.uk .",
      "Postgraduate",
-     "Jesus College, my home. I am truly grateful to be able to call Jesus College my second home. It was my preferred option when I first applied for my MPhil and I could not be happier to still be here during my PhD! There are many reasons why Jesus stands out from the other colleges: from its fantastic facilities to its glorious formal dinners and to its wonderful café and brewery room. The Quincentenary Library is a lovely place to study. It has many spaces to choose from and everything...",
-     "Jesus College has been a great home for me during my PhD. I chose Jesus College for a number of reasons – first, the location. We are central enough to be within easy walking distance of most things, but far enough away to avoid the hustle and bustle (and tourists in summer!). The College also has extensive grounds, with amenities like the hockey pitch, football pitch and tennis courts all on site. Secondly, the accommodation is some of the best I’ve seen in Cambridge. My house was newly renovated when...",
-     "I chose Jesus College because of the great mixture of undergraduates and postgraduates, and when I first visited I thought it was the most beautiful place I had ever seen! The sense of community in Jesus has had an enormous impact on my experience here. Whether you need help, advice, cheering up or even just a chat there is always someone there to put a smile on your face. From the MCR committee to the Porters, the canteen staff to the gardeners, everyone is so friendly and welcoming. Jesus also...",
-     "When applying to Cambridge colleges it can feel a bit overwhelming as there are so many to choose from. I applied to Jesus College because it has a large MCR which was important for me because I wanted to feel part of a community. Now that I’m doing my PhD here, I’m very glad I did choose a college with a large postgraduate community. Throughout the year there are lots of postgraduate events, including formal dinners, special formals at Christmas and Easter, bops in the bar and film nights in..."
+     "I chose Jesus College because of the great mixture of undergraduates and postgraduates, and when I first visited I thought it was the most beautiful place I had ever seen! The sense of community in Jesus has had an enormous impact on my experience here. Whether you need help, advice, cheering up or even just a chat there is always someone there to put a smile on your face. From the MCR committee to the Porters, the canteen staff to the gardeners, everyone is so friendly and welcoming. Jesus also..."
     ],
     "status": 200,
     "title": "Scholarships and Bursaries | Jesus College in the University of Cambridge",
@@ -33344,7 +33337,7 @@
    }
   },
   "https://www.murrayedwards.cam.ac.uk/study-us/postgraduates/postgraduate-funding": {
-   "fail_runs": 56,
+   "fail_runs": 57,
    "last_changed": null,
    "last_error": "HTTP 403",
    "name": "Murray Edwards College — Postgraduate funding",
@@ -33971,7 +33964,7 @@
    }
   },
   "https://www.robinson.cam.ac.uk/prospective-students/postgraduate/sykes-studentship": {
-   "fail_runs": 19,
+   "fail_runs": 20,
    "last_changed": "2026-10-20",
    "last_error": "HTTP 403",
    "name": "Robinson College — Sykes Studentship",
